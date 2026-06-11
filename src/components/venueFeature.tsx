@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import  { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { MapPin, Star, CalendarDays, Ticket, ShieldCheck, Zap, Users, Clock, Flame } from 'lucide-react';
+import { MapPin, Star,  Ticket, ShieldCheck, Zap, Users, Clock, Flame } from 'lucide-react';
 import type { Variants } from 'framer-motion';
 
 // --- Premium Entrance Animations ---

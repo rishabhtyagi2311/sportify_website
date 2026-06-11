@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { motion } from 'framer-motion';
 import { Users, ShieldCheck, Calendar, MessageSquare, FileText, MapPin, Trophy, Star, ChevronRight } from 'lucide-react';
 import type { Variants } from 'framer-motion';

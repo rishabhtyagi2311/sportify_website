@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Activity } from 'lucide-react';
 import HeroSection from './components/overview';
 import SportsVerseSection from './components/footballFeature';

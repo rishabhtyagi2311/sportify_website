@@ -1,6 +1,6 @@
-import React from 'react';
+
 import { motion } from 'framer-motion';
-import { Activity, Trophy, Users, ChevronRight, Timer, Swords, BarChart3 } from 'lucide-react';
+import { Activity, Trophy, Users, ChevronRight, Timer,  BarChart3 } from 'lucide-react';
 import type { Variants } from 'framer-motion';
 
 // --- Premium Spring & Blur Animations ---
